@@ -213,6 +213,10 @@ This project was collaboratively developed by:
 - P. Jahnavi
 - G. Satwika
 
+## 📑 Project Documentation
+
+[📥 View / Download Project Report](DS_Project_AIRPORT.pdf)
+
 ## 🎓 Project Purpose
 
 This project was developed as part of the Data Structures subject to demonstrate the practical implementation of Queue data structures and scheduling algorithms using Java.
